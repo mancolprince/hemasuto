@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hemasuto Builders | Quality Construction</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-white font-sans text-slate-900">
+
+<!-- ═══════ HEADER ═══════ -->
+<header class="flex justify-between items-center p-4 bg-gray-950 text-white sticky top-0 z-50 shadow-xl">
+    <div class="logo">
+        <a href="#"><img src="hemasutologo.jpg" class="w-[60px] h-[60px]" alt="Hemasuto Builders logo"></a>
+    </div>
+    <button onclick="toggleMobileMenu()" class="md:hidden text-white p-2">
+        <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+    </button>
+    <nav class="main-nav hidden md:flex">
+        <ul class="flex gap-6 font-semibold uppercase text-sm tracking-widest">
+            <li><a href="#" class="text-white hover:text-red-500 transition">Home</a></li>
+            <li><a href="#journey" class="text-white hover:text-red-500 transition">About</a></li>
+            <li><a href="#services" class="text-white hover:text-red-500 transition">Services</a></li>
+            <li><a href="#projects" class="text-white hover:text-red-500 transition">Projects</a></li>
+            <li><a href="#contact-section" class="text-white hover:text-red-500 transition">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+
+<!-- ═══════ HERO ═══════ -->
+<section id="home" class="relative bg-[url('https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=1920&auto=format&fit=crop')] bg-cover bg-center bg-no-repeat bg-gray-700 bg-blend-multiply py-40 px-6 text-center text-white">
+    <div class="max-w-4xl mx-auto flex flex-col items-center">
+        <p class="animate-hero text-xl text-gray-200 mb-4 tracking-widest uppercase" style="animation-delay:0.2s">Mabuhay!</p>
+        <h1 class="animate-hero text-5xl md:text-7xl font-extrabold tracking-tighter mb-2" style="animation-delay:0.4s">Welcome to</h1>
+        <h2 class="animate-hero text-5xl md:text-7xl font-extrabold tracking-tighter mb-8 text-red-600" style="animation-delay:0.6s">Hemasuto Builders!</h2>
+        <div class="animate-hero w-24 h-1 bg-white mb-8" style="animation-delay:0.7s"></div>
+        <p class="animate-hero text-lg md:text-2xl text-gray-200 mb-10 max-w-2xl font-light italic" style="animation-delay:0.8s">"Your Dream House, We Build."</p>
+        <a href="https://m.me/hemasutobuilderscalbayog" target="_blank" class="animate-hero bg-red-700 hover:bg-red-800 text-white px-10 py-4 rounded-full font-bold uppercase tracking-widest transition transform hover:scale-105 shadow-2xl" style="animation-delay:1s">Start Your Project</a>
+    </div>
+</section>
+
+<!-- ═══════ ABOUT ═══════ -->
+<section id="journey" class="bg-slate-950 text-white py-28 px-6 overflow-hidden">
+    <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-20 items-center">
+        <div class="reveal-left space-y-8">
+            <div class="inline-block px-4 py-1 border border-red-700 text-red-500 text-xs font-bold uppercase tracking-widest rounded-full">Established Quality</div>
+            <h2 class="text-4xl md:text-6xl font-extrabold text-slate-100 leading-tight">Our Journey & <span class="text-red-700">Achievements.</span></h2>
+            <p class="text-slate-400 text-lg leading-relaxed">Based in Calbayog City, Hemasuto Builders has redefined the local skyline through a relentless pursuit of excellence. From humble beginnings to leading large-scale residential and commercial developments, our mission remains structural integrity paired with modern aesthetics.</p>
+            <div class="flex gap-10 py-4">
+                <div><span class="block text-4xl font-bold text-white">100+</span><span class="text-xs uppercase text-slate-500 font-bold tracking-widest">Projects Done</span></div>
+                <div><span class="block text-4xl font-bold text-white">20+</span><span class="text-xs uppercase text-slate-500 font-bold tracking-widest">Years Experience</span></div>
+            </div>
+        </div>
+        <div class="reveal-right">
+            <div class="relative rounded-3xl overflow-hidden border border-slate-800 shadow-2xl transform rotate-2 hover:rotate-0 transition-transform duration-500">
+                <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?q=80&w=800" alt="Achievements" class="w-full h-[450px] object-cover">
+                <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-transparent to-transparent"></div>
+            </div>
+        </div>
+        <!-- ✅ UPDATED: Learn More now opens the About Popup -->
+        <button onclick="openAboutPopup()" class="px-8 py-3 bg-transparent border-2 border-red-600 text-white font-bold rounded-full transition-all duration-300 hover:bg-red-600 hover:scale-105 active:scale-95 shadow-lg">Learn More</button>
+    </div>
+</section>
+
+<!-- ═══════ SERVICES ═══════ -->
+<section id="services" class="py-24 bg-slate-50">
+    <div class="max-w-7xl mx-auto px-6">
+        <div class="text-center mb-16">
+            <h2 class="text-sm font-bold text-red-700 uppercase tracking-[0.3em] mb-4">What We Do</h2>
+            <h3 class="text-4xl md:text-5xl font-black text-slate-900 uppercase">Professional Services</h3>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+            <div onclick="openModal('photos/proposed 2 storey residental house w roof deck @ gandara samar.jpg')" class="group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-2xl transition-all cursor-pointer">
+                <div class="h-64 overflow-hidden"><img src="photos/proposed 2 storey residental house w roof deck @ gandara samar.jpg" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"></div>
+                <div class="p-8"><h4 class="text-xl font-bold text-slate-800 uppercase mb-2">Residential Construction</h4><p class="text-slate-500 text-sm">Building custom homes tailored to your lifestyle and comfort.</p></div>
+            </div>
+            <div onclick="openModal('PERSPECTIVE 2/PERSPECTIVE 2/Red Iron Hotel design b.jpg')" class="group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-2xl transition-all cursor-pointer">
+                <div class="h-64 overflow-hidden"><img src="PERSPECTIVE 2/PERSPECTIVE 2/Red Iron Hotel design b.jpg" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"></div>
+                <div class="p-8"><h4 class="text-xl font-bold text-slate-800 uppercase mb-2">Commercial Projects</h4><p class="text-slate-500 text-sm">Scalable solutions for businesses, offices, and retail spaces.</p></div>
+            </div>
+            <div onclick="openModal('photos/Restoration of two storey ancestral house (Mrs. Sanchez)  @ tinambacan.jpg')" class="group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-2xl transition-all cursor-pointer">
+                <div class="h-64 overflow-hidden"><img src="photos/Restoration of two storey ancestral house (Mrs. Sanchez)  @ tinambacan.jpg" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"></div>
+                <div class="p-8"><h4 class="text-xl font-bold text-slate-800 uppercase mb-2">Renovation & Remodel</h4><p class="text-slate-500 text-sm">Transforming existing spaces into modern, functional environments.</p></div>
+            </div>
+            <div onclick="openModal('PERSPECTIVES/PERSPECTIVES/(CHIN)  PROPOSED HOTEL RESORT.jpg')" class="group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-2xl transition-all cursor-pointer">
+                <div class="h-64 overflow-hidden"><img src="PERSPECTIVES/PERSPECTIVES/(CHIN)  PROPOSED HOTEL RESORT.jpg" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"></div>
+                <div class="p-8"><h4 class="text-xl font-bold text-slate-800 uppercase mb-2">Interior Finishing</h4><p class="text-slate-500 text-sm">Exquisite ceiling designs, painting, and high-end tile works.</p></div>
+            </div>
+            <div onclick="openModal('PERSPECTIVE 2/PERSPECTIVE 2/san antonio.jpg')" class="group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-2xl transition-all cursor-pointer">
+                <div class="h-64 overflow-hidden"><img src="PERSPECTIVE 2/PERSPECTIVE 2/san antonio.jpg" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"></div>
+                <div class="p-8"><h4 class="text-xl font-bold text-slate-800 uppercase mb-2">Site Development</h4><p class="text-slate-500 text-sm">Comprehensive land clearing, grading, and foundation prep.</p></div>
+            </div>
+            <div onclick="openModal('PERSPECTIVE 2/PERSPECTIVE 2/Caranzo.jpg')" class="group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-2xl transition-all cursor-pointer">
+                <div class="h-64 overflow-hidden"><img src="PERSPECTIVE 2/PERSPECTIVE 2/Caranzo.jpg" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"></div>
+                <div class="p-8"><h4 class="text-xl font-bold text-slate-800 uppercase mb-2">Project Management</h4><p class="text-slate-500 text-sm">Full supervision to ensure your project is on time and budget.</p></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ═══════ PROJECTS ═══════ -->
+<section id="projects" class="py-24 bg-gray-950">
+    <div class="max-w-7xl mx-auto px-6">
+        <div class="mb-12 border-l-8 border-red-700 pl-8">
+            <h2 class="text-4xl font-black text-white uppercase">Our Projects</h2>
+        </div>
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 bg-gray-50 rounded-[40px] p-6 md:p-10 border border-slate-200">
+            <div class="lg:col-span-7 lg:sticky lg:top-24 h-fit">
+                <div class="relative group">
+                    <div class="aspect-[16/10] bg-slate-200 rounded-[30px] overflow-hidden shadow-2xl">
+                        <img id="mainProjectImg" src="" class="w-full h-full object-cover">
+                    </div>
+                    <button onclick="prevProject()" class="absolute left-4 top-1/2 -translate-y-1/2 bg-white/80 p-4 rounded-full shadow-lg hover:bg-red-700 hover:text-white transition-all">
+                        <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path d="M15 19l-7-7 7-7"/></svg>
+                    </button>
+                    <button onclick="nextProject()" class="absolute right-4 top-1/2 -translate-y-1/2 bg-white/80 p-4 rounded-full shadow-lg hover:bg-red-700 hover:text-white transition-all">
+                        <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg>
+                    </button>
+                </div>
+                <div class="mt-8">
+                    <h3 id="projectTitle" class="text-3xl font-black text-slate-900 uppercase italic"></h3>
+                    <p id="projectDesc" class="text-slate-600 text-lg mt-4 leading-relaxed"></p>
+                </div>
+            </div>
+            <div class="lg:col-span-5 bg-white rounded-[30px] p-6 shadow-xl border border-slate-100">
+                <h4 class="text-xs font-bold text-slate-400 uppercase tracking-widest mb-6 px-2">Project Gallery</h4>
+                <div id="thumbContainer" class="space-y-4 max-h-[500px] overflow-y-auto pr-2 custom-scrollbar"></div>
+            </div>
+        </div>
+        <div class="mt-10 text-center">
+            <button onclick="openGallery()" class="inline-flex items-center gap-4 px-12 py-5 bg-red-700 text-white font-black uppercase tracking-widest rounded-full hover:bg-red-800 transition-all transform hover:scale-105 shadow-2xl">
+                View More Projects
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path d="M13 7l5 5m0 0l-5 5m5-5H6"/></svg>
+            </button>
+        </div>
+    </div>
+</section>
+
+<!-- ═══════ CONTACT ═══════ -->
+<div id="contact-section" class="max-w-7xl mx-auto py-12 px-6">
+    <div class="bg-slate-900 text-white p-12 rounded-[40px] shadow-2xl">
+        <h4 class="text-2xl font-black uppercase italic mb-8 pb-4 border-b border-slate-800">Office Info</h4>
+        <div class="space-y-6">
+            <div class="flex items-center gap-6">
+                <div class="w-12 h-12 bg-red-700/10 rounded-full flex items-center justify-center border border-red-700/30"><svg width="20" height="20" fill="red" viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/></svg></div>
+                <span class="text-slate-300 font-medium italic">Calbayog City, Western Samar, PH</span>
+            </div>
+            <div class="flex items-center gap-6">
+                <div class="w-12 h-12 bg-red-700/10 rounded-full flex items-center justify-center border border-red-700/30"><svg width="20" height="20" fill="red" viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.82 3.76 5.14 6.59 6.59l2.2-2.2c.28-.28.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg></div>
+                <span class="text-slate-300 font-medium italic">+63 (976) 000-0000</span>
+            </div>
+            <div class="flex items-center gap-6">
+                <div class="w-12 h-12 bg-red-700/10 rounded-full flex items-center justify-center border border-red-700/30"><svg width="20" height="20" fill="red" viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg></div>
+                <span class="text-slate-300 font-medium italic">info@hemasuto.com</span>
+            </div>
+        </div>
+        <div class="mt-12">
+            <h5 class="text-xs font-black uppercase tracking-[0.3em] text-slate-500 mb-8">Official Social Channels</h5>
+            <div class="flex flex-wrap gap-5">
+                <a href="https://facebook.com/hemasutobuilderscalbayog" target="_blank" class="w-16 h-16 flex items-center justify-center rounded-2xl bg-slate-800 hover:bg-[#1877F2] transition-all duration-300 social-icon shadow-lg">
+                    <svg width="28" height="28" fill="white" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.469h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.469h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+                </a>
+                <a href="https://www.instagram.com/hemasutobuildersofficial/?hl=en" target="_blank" class="w-16 h-16 flex items-center justify-center rounded-2xl bg-slate-800 transition-all duration-300 social-icon shadow-lg insta-hover">
+                    <svg width="28" height="28" fill="white" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.791-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.209-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+                </a>
+                <a href="mailto:info@hemasuto.com" class="w-16 h-16 flex items-center justify-center rounded-2xl bg-slate-800 hover:bg-red-700 transition-all duration-300 social-icon shadow-lg">
+                    <svg width="28" height="28" fill="none" stroke="white" stroke-width="2" viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                </a>
+                <a href="viber://chat?number=YOUR_NUMBER" target="_blank" class="w-16 h-16 flex items-center justify-center rounded-2xl bg-slate-800 hover:bg-[#7360F2] transition-all duration-300 social-icon shadow-lg">
+                    <svg width="30" height="30" viewBox="0 0 24 24" fill="white">
+                        <path d="M18.067 14.621c-.482-.163-2.316-1.144-2.677-1.275-.36-.131-.623-.197-.885.197-.263.393-1.018 1.275-1.248 1.537-.229.262-.459.295-.941.033-.483-.262-2.037-.751-3.88-2.395-1.434-1.278-2.402-2.857-2.684-3.348-.282-.491-.03-.757.212-1.001.218-.219.483-.561.724-.842.242-.282.322-.479.483-.799.16-.32.08-.6-.041-.861-.12-.262-1.05-2.528-1.444-3.47-.384-.916-.773-.792-1.05-.806-.271-.014-.582-.017-.893-.017-.311 0-.819.117-1.245.58-.426.463-1.626 1.59-1.626 3.876s1.664 4.493 1.894 4.805c.229.311 3.275 5.002 7.934 7.012 1.108.478 1.973.764 2.648.978 1.112.353 2.126.304 2.926.184.892-.134 2.744-1.121 3.131-2.203.387-1.082.387-2.01.271-2.203-.117-.194-.431-.311-.913-.474zM12 0C5.373 0 0 4.881 0 10.9s4.238 10.9 12 10.9c.96 0 1.884-.08 2.768-.228L19.4 24l-.565-4.496C21.841 17.766 24 14.57 24 10.9 24 4.881 18.627 0 12 0z"/>
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+
+</main>
+
+<footer class="bg-slate-950 py-12 text-center text-slate-500 border-t border-slate-900">
+    <p class="uppercase tracking-widest text-xs">© 2026 Hemasuto Builders | Calbayog City</p>
+</footer>
+
+<!-- ═══════════════════════════════════════
+     OVERLAY 1 — FULL GALLERY
+════════════════════════════════════════ -->
+<div id="galleryOverlay">
+    <div class="max-w-7xl mx-auto py-12 px-6">
+        <div class="flex justify-between items-center mb-10 border-b border-slate-800 pb-6">
+            <h2 class="text-3xl font-black text-white uppercase italic">Full <span class="text-red-600">Gallery</span></h2>
+            <button onclick="closeGallery()" class="gallery-close-btn">&times;</button>
+        </div>
+        <div class="flex flex-wrap gap-3 mb-10">
+            <button onclick="filterGallery('All')"                class="pop-filter-btn active-pop">All</button>
+            <button onclick="filterGallery('Residential')"        class="pop-filter-btn">Residential</button>
+            <button onclick="filterGallery('Commercial')"         class="pop-filter-btn">Commercial</button>
+            <button onclick="filterGallery('Renovation')"         class="pop-filter-btn">Renovation</button>
+            <button onclick="filterGallery('Interior')"           class="pop-filter-btn">Interior</button>
+            <button onclick="filterGallery('Site Development')"   class="pop-filter-btn">Site Development</button>
+            <button onclick="filterGallery('Project Management')" class="pop-filter-btn">Project Management</button>
+        </div>
+        <div id="galleryGrid" class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-4"></div>
+    </div>
+</div>
+
+<!-- ═══════════════════════════════════════
+     OVERLAY 2 — PROJECT DETAIL + INTERIORS
+════════════════════════════════════════ -->
+<div id="detailOverlay">
+    <div id="detailBox">
+        <div class="detail-close-row">
+            <button onclick="closeDetail()" class="detail-close-btn">&times;</button>
+        </div>
+        <img id="detailHero" src="" alt="">
+        <div class="detail-body">
+            <p id="detailCat"></p>
+            <h3 id="detailName"></h3>
+            <p id="detailDesc"></p>
+            <p class="interior-label">🏠 Interior Views — click to enlarge</p>
+            <div id="detailInteriors"></div>
+        </div>
+    </div>
+</div>
+
+<!-- ═══════════════════════════════════════
+     OVERLAY 3 — INTERIOR LIGHTBOX
+════════════════════════════════════════ -->
+<div id="lightboxOverlay">
+    <button onclick="closeLightbox()" class="lightbox-close-btn">&times;</button>
+    <img id="lightboxImg" src="" alt="">
+</div>
+
+<!-- Services image modal -->
+<div id="imageModal">
+    <button onclick="closeModal()" class="modal-close-btn">&times;</button>
+    <img id="modalImg" src="">
+</div>
+
+<!-- ═══════════════════════════════════════
+     ABOUT POPUP — opened by "Learn More"
+════════════════════════════════════════ -->
+<div id="aboutPopup">
+    <button class="about-close-btn" onclick="closeAboutPopup()">&times;</button>
+
+    <div class="about-inner">
+
+        <!-- ① BANNER -->
+        <div class="about-banner">
+            <div class="about-banner-grid"></div>
+            <span class="about-banner-tag">Est. 2004 · Calbayog City, Western Samar</span>
+            <h1 class="about-banner-title">Hemasuto Builders</h1>
+            <div class="about-banner-line"></div>
+            <p class="about-banner-tagline">"Your Dream House, We Build."</p>
+        </div>
+
+        <!-- ② COMPANY PROFILE -->
+        <div class="about-section">
+            <div class="about-section-head">
+                <div class="about-section-bar"></div>
+                <div>
+                    <p class="about-section-label">About Us</p>
+                    <h2 class="about-section-title">Company Profile</h2>
+                </div>
+            </div>
+            <div class="about-info-grid">
+                <div class="about-info-cell"><p class="about-info-label">Company Name</p><p class="about-info-val">Hemasuto Builders</p></div>
+                <div class="about-info-cell"><p class="about-info-label">Founded</p><p class="about-info-val">2004</p></div>
+                <div class="about-info-cell"><p class="about-info-label">Location</p><p class="about-info-val">Calbayog City, Western Samar, PH</p></div>
+                <div class="about-info-cell"><p class="about-info-label">Specialization</p><p class="about-info-val">Residential &amp; Commercial Construction</p></div>
+                <div class="about-info-cell"><p class="about-info-label">Projects Completed</p><p class="about-info-val">100+ Projects</p></div>
+                <div class="about-info-cell"><p class="about-info-label">Years of Experience</p><p class="about-info-val">20+ Years</p></div>
+            </div>
+            <div class="about-text-block">
+                <p class="about-text-label">Mission</p>
+                <p>Hemasuto Builders is committed to delivering world-class construction services that combine structural integrity with modern aesthetics. We transform every client's vision into a lasting reality — built with precision, passion, and purpose.</p>
+            </div>
+            <div class="about-text-block">
+                <p class="about-text-label">Vision</p>
+                <p>To be the most trusted and innovative construction company in Western Samar — known for quality craftsmanship, honest dealings, and the communities we help build, one home at a time.</p>
+            </div>
+        </div>
+
+        <!-- ③ HISTORY -->
+        <div class="about-section">
+            <div class="about-section-head">
+                <div class="about-section-bar"></div>
+                <div>
+                    <p class="about-section-label">Our Story</p>
+                    <h2 class="about-section-title">History</h2>
+                </div>
+            </div>
+            <div class="about-timeline">
+                <div class="about-tl-item">
+                    <div class="about-tl-dot"></div>
+                    <p class="about-tl-year">2004 — The Beginning</p>
+                    <p class="about-tl-text">Hemasuto Builders was founded in Calbayog City by a group of passionate engineers and craftsmen determined to raise the standard of construction in Western Samar. Starting with small residential projects, the team quickly built a reputation for reliability and quality.</p>
+                </div>
+                <div class="about-tl-item">
+                    <div class="about-tl-dot"></div>
+                    <p class="about-tl-year">2008–2012 — Growth Phase</p>
+                    <p class="about-tl-text">The company expanded into commercial developments, taking on multi-story buildings, government-assisted housing, and commercial plazas. The team grew significantly, bringing in licensed architects, civil engineers, and specialist tradespeople.</p>
+                </div>
+                <div class="about-tl-item">
+                    <div class="about-tl-dot"></div>
+                    <p class="about-tl-year">2015 — Milestone: 50 Projects</p>
+                    <p class="about-tl-text">Hemasuto celebrated its 50th project — a landmark two-story ancestral home restoration in Tinambacan. This milestone marked the company's commitment to both new construction and the preservation of heritage structures.</p>
+                </div>
+                <div class="about-tl-item">
+                    <div class="about-tl-dot"></div>
+                    <p class="about-tl-year">2019–2021 — Innovation &amp; Design</p>
+                    <p class="about-tl-text">Hemasuto adopted modern 3D rendering tools, allowing clients to visualize their dream homes before groundbreaking. The design-build approach became a signature offering, bridging architecture and construction under one roof.</p>
+                </div>
+                <div class="about-tl-item">
+                    <div class="about-tl-dot active"></div>
+                    <p class="about-tl-year">2024 — Present: 100+ Projects &amp; Counting</p>
+                    <p class="about-tl-text">Today, Hemasuto Builders stands as one of the most respected construction firms in Western Samar, with over 100 completed projects from luxury residences to hotel developments — guided by: <em class="about-tl-em">"Your Dream House, We Build."</em></p>
+                </div>
+            </div>
+        </div>
+
+        <!-- ④ ORG CHART -->
+        <div class="about-section">
+            <div class="about-section-head">
+                <div class="about-section-bar"></div>
+                <div>
+                    <p class="about-section-label">Meet the Team</p>
+                    <h2 class="about-section-title">Organizational Chart</h2>
+                </div>
+            </div>
+
+            <div class="org-wrap">
+
+                <!-- Level 1: CEO -->
+                <div class="org-card org-top">
+                    <div class="org-photo org-lg">
+                        <!-- ✏️ Replace src with your photo e.g. src="photos/owner.jpg" -->
+                        <img src="" alt="Owner" onerror="this.style.display='none'">
+                        <svg class="org-fallback" width="36" height="36" fill="#555" viewBox="0 0 24 24"><path d="M12 12c2.7 0 4.8-2.1 4.8-4.8S14.7 2.4 12 2.4 7.2 4.5 7.2 7.2 9.3 12 12 12zm0 2.4c-3.2 0-9.6 1.6-9.6 4.8v2.4h19.2v-2.4c0-3.2-6.4-4.8-9.6-4.8z"/></svg>
+                    </div>
+                    <!-- ✏️ Replace with real name & role -->
+                    <p class="org-name org-name-lg">[ Henry Sharky T. Mancol ]</p>
+                    <p class="org-role org-role-lg">Owner / CEO</p>
+                </div>
+
+                <div class="org-vline"></div>
+                <div class="org-hline" style="width:min(580px,90vw)"></div>
+
+                <!-- Level 2: 3 people -->
+                <div class="org-row">
+                    <div class="org-col">
+                        <div class="org-vline"></div>
+                        <div class="org-card org-mid">
+                            <div class="org-photo org-md"><img src="" alt="" onerror="this.style.display='none'"><svg class="org-fallback" width="28" height="28" fill="#555" viewBox="0 0 24 24"><path d="M12 12c2.7 0 4.8-2.1 4.8-4.8S14.7 2.4 12 2.4 7.2 4.5 7.2 7.2 9.3 12 12 12zm0 2.4c-3.2 0-9.6 1.6-9.6 4.8v2.4h19.2v-2.4c0-3.2-6.4-4.8-9.6-4.8z"/></svg></div>
+                            <p class="org-name org-name-md">[ Name ]</p>
+                            <p class="org-role org-role-md">Project Manager</p>
+                        </div>
+                    </div>
+                    <div class="org-col">
+                        <div class="org-vline"></div>
+                        <div class="org-card org-mid">
+                            <div class="org-photo org-md"><img src="" alt="" onerror="this.style.display='none'"><svg class="org-fallback" width="28" height="28" fill="#555" viewBox="0 0 24 24"><path d="M12 12c2.7 0 4.8-2.1 4.8-4.8S14.7 2.4 12 2.4 7.2 4.5 7.2 7.2 9.3 12 12 12zm0 2.4c-3.2 0-9.6 1.6-9.6 4.8v2.4h19.2v-2.4c0-3.2-6.4-4.8-9.6-4.8z"/></svg></div>
+                            <p class="org-name org-name-md">[ Name ]</p>
+                            <p class="org-role org-role-md">Lead Architect</p>
+                        </div>
+                    </div>
+                    <div class="org-col">
+                        <div class="org-vline"></div>
+                        <div class="org-card org-mid">
+                            <div class="org-photo org-md"><img src="" alt="" onerror="this.style.display='none'"><svg class="org-fallback" width="28" height="28" fill="#555" viewBox="0 0 24 24"><path d="M12 12c2.7 0 4.8-2.1 4.8-4.8S14.7 2.4 12 2.4 7.2 4.5 7.2 7.2 9.3 12 12 12zm0 2.4c-3.2 0-9.6 1.6-9.6 4.8v2.4h19.2v-2.4c0-3.2-6.4-4.8-9.6-4.8z"/></svg></div>
+                            <p class="org-name org-name-md">[ Name ]</p>
+                            <p class="org-role org-role-md">Civil Engineer</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="org-vline"></div>
+                <div class="org-hline" style="width:min(720px,95vw)"></div>
+
+                <!-- Level 3: 6 people -->
+                <div class="org-row">
+                    <div class="org-col">
+                        <div class="org-vline org-vline-sm"></div>
+                        <div class="org-card org-bot">
+                            <div class="org-photo org-sm"><img src="" alt="" onerror="this.style.display='none'"><svg class="org-fallback" width="24" height="24" fill="#555" viewBox="0 0 24 24"><path d="M12 12c2.7 0 4.8-2.1 4.8-4.8S14.7 2.4 12 2.4 7.2 4.5 7.2 7.2 9.3 12 12 12zm0 2.4c-3.2 0-9.6 1.6-9.6 4.8v2.4h19.2v-2.4c0-3.2-6.4-4.8-9.6-4.8z"/></svg></div>
+                            <p class="org-name org-name-sm">[ Name ]</p>
+                            <p class="org-role org-role-sm">Site Foreman</p>
+                        </div>
+                    </div>
+                    <div class="org-col">
+                        <div class="org-vline org-vline-sm"></div>
+                        <div class="org-card org-bot">
+                            <div class="org-photo org-sm"><img src="" alt="" onerror="this.style.display='none'"><svg class="org-fallback" width="24" height="24" fill="#555" viewBox="0 0 24 24"><path d="M12 12c2.7 0 4.8-2.1 4.8-4.8S14.7 2.4 12 2.4 7.2 4.5 7.2 7.2 9.3 12 12 12zm0 2.4c-3.2 0-9.6 1.6-9.6 4.8v2.4h19.2v-2.4c0-3.2-6.4-4.8-9.6-4.8z"/></svg></div>
+                            <p class="org-name org-name-sm">[ Name ]</p>
+                            <p class="org-role org-role-sm">Estimator</p>
+                        </div>
+                    </div>
+                    <div class="org-col">
+                        <div class="org-vline org-vline-sm"></div>
+                        <div class="org-card org-bot">
+                            <div class="org-photo org-sm"><img src="" alt="" onerror="this.style.display='none'"><svg class="org-fallback" width="24" height="24" fill="#555" viewBox="0 0 24 24"><path d="M12 12c2.7 0 4.8-2.1 4.8-4.8S14.7 2.4 12 2.4 7.2 4.5 7.2 7.2 9.3 12 12 12zm0 2.4c-3.2 0-9.6 1.6-9.6 4.8v2.4h19.2v-2.4c0-3.2-6.4-4.8-9.6-4.8z"/></svg></div>
+                            <p class="org-name org-name-sm">[ Name ]</p>
+                            <p class="org-role org-role-sm">Interior Designer</p>
+                        </div>
+                    </div>
+                    <div class="org-col">
+                        <div class="org-vline org-vline-sm"></div>
+                        <div class="org-card org-bot">
+                            <div class="org-photo org-sm"><img src="" alt="" onerror="this.style.display='none'"><svg class="org-fallback" width="24" height="24" fill="#555" viewBox="0 0 24 24"><path d="M12 12c2.7 0 4.8-2.1 4.8-4.8S14.7 2.4 12 2.4 7.2 4.5 7.2 7.2 9.3 12 12 12zm0 2.4c-3.2 0-9.6 1.6-9.6 4.8v2.4h19.2v-2.4c0-3.2-6.4-4.8-9.6-4.8z"/></svg></div>
+                            <p class="org-name org-name-sm">[ Name ]</p>
+                            <p class="org-role org-role-sm">Safety Officer</p>
+                        </div>
+                    </div>
+                    <div class="org-col">
+                        <div class="org-vline org-vline-sm"></div>
+                        <div class="org-card org-bot">
+                            <div class="org-photo org-sm"><img src="" alt="" onerror="this.style.display='none'"><svg class="org-fallback" width="24" height="24" fill="#555" viewBox="0 0 24 24"><path d="M12 12c2.7 0 4.8-2.1 4.8-4.8S14.7 2.4 12 2.4 7.2 4.5 7.2 7.2 9.3 12 12 12zm0 2.4c-3.2 0-9.6 1.6-9.6 4.8v2.4h19.2v-2.4c0-3.2-6.4-4.8-9.6-4.8z"/></svg></div>
+                            <p class="org-name org-name-sm">[ Name ]</p>
+                            <p class="org-role org-role-sm">Procurement</p>
+                        </div>
+                    </div>
+                    <div class="org-col">
+                        <div class="org-vline org-vline-sm"></div>
+                        <div class="org-card org-bot">
+                            <div class="org-photo org-sm"><img src="" alt="" onerror="this.style.display='none'"><svg class="org-fallback" width="24" height="24" fill="#555" viewBox="0 0 24 24"><path d="M12 12c2.7 0 4.8-2.1 4.8-4.8S14.7 2.4 12 2.4 7.2 4.5 7.2 7.2 9.3 12 12 12zm0 2.4c-3.2 0-9.6 1.6-9.6 4.8v2.4h19.2v-2.4c0-3.2-6.4-4.8-9.6-4.8z"/></svg></div>
+                            <p class="org-name org-name-sm">[ Name ]</p>
+                            <p class="org-role org-role-sm">Admin / Finance</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div><!-- end org-wrap -->
+            <p class="org-note">✏️ Replace each <code>src=""</code> with your photo path (e.g. <code>src="photos/owner.jpg"</code>) and update all [ Name ] / role labels.</p>
+        </div><!-- end org section -->
+
+    </div><!-- end about-inner -->
+</div><!-- end aboutPopup -->
+
+<!-- Messenger bubble -->
+<a href="https://m.me/hemasutobuilderscalbayog" target="_blank" class="messenger-bubble">
+    <svg width="30" height="30" viewBox="0 0 24 24" fill="white"><path d="M12 2C6.477 2 2 6.145 2 11.258c0 2.908 1.462 5.503 3.746 7.215v3.527a.5.5 0 0 0 .734.442l3.905-2.146c.52.144 1.059.22 1.615.22 5.523 0 10-4.145 10-9.258S17.523 2 12 2zm1.143 11.536l-2.428-2.589-4.73 2.589 5.204-5.526 2.428 2.59 4.73-2.59-5.204 5.526z"/></svg>
+</a>
+
+<script src="js/script.js"></script>
+</body>
+</html>
